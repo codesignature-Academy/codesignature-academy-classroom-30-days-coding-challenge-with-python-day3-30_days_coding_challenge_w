@@ -1,40 +1,41 @@
 # composition about yourself
-# print("My name is John, I am a web developer, i love rice and chicken, i speak spanish\nI am 25 years old and I live in Mexico City.")
+print("My name is Madueke Gerald, I am an upcoming developer, i love moi-moi, i speak English./n And I am 16 years old and I live in Aba. I am a friendly and hardworking student who loves learning new things.")
 
-# create variables to store user information
-name = "John"
-occupation = "Web Developer"
-favorite_food = "Beans"
-language = "Spanish"
-age = 25
-residence = "Mexico City"
+name = "Maduueke Gerald"
+occupation = "upcoming developer"
+favorite_food = "moi-moi"
+language = "English"
+age = 16
+residence = "Aba"
+short_name_about_yourself = "I am a friendly and hardworking student who loves learning new things."
 
-"""
-1) variable names do not start with digits or special_characters
-2) variable names must not contain any special characters except the underscore(_)
-Ways to name a variable:
-1) snakecase === my_variable_name
-2) camelcase ==== myVariableName
-3) Pascalcase ==== MyVariableName
-"""
+print(name)
+print(occupation)
+print(favorite_food)
+print(language)
+print(age)
+print(residence)
+print(short_name_about_yourself)
 
-# print("My name is",name,"I am a",occupation, "i love",favorite_food, "i speak", language,"\nI am ",age ,"years old and I live in ",residence)
-
-# age = str(age)
-
-# print("My name is " + name +" I am a " + occupation + " i love " + favorite_food + "i speak"+ language +"\nI am " + age  + "years old and I live in " + residence)
-
-
-# print(f"My name is {name}, I am a {occupation}, i love {favorite_food}, i speak {language}\nI am {age} years old and I live in {residence}.")
-
+print()
+print()
+print()
+print()
+print("Welcome. Please endeavour to fill the details correctly")
 name = input("Enter your name: ")
 occupation = input("What's Your Occupation? ")
 favorite_food = input("What's Your Favorite Food? ")
 language = input("What Language Do You Speak? ")
-age = int(input("How Old Are You? "))
+age = str(input("How Old Are You? "))
 residence = input("Where Do You Reside? ")
 hobbies = input("What are your hobbies? ")
+bio = input("Write short note about yourself? ")
+print("Thanks.")
+print("Wait for your profile")
 
 print()
-print()
-print(f"My name is {name}, I am a {occupation}, i love {favorite_food}, i speak {language}\nI am {age} years old and I live in {residence}. My hobbies are {hobbies}.")
+print("STUDENT PROFILE👌")
+print(f"My name is {name}, I am a {occupation}, i love {favorite_food}, i speak {language}\nI am {age} years old and I live in {residence}. My hobbies are {hobbies}\n {bio}")
+print("My name is",name,"I am an",occupation,"I love",favorite_food,"I speak",language,"\nI am",age,"years old and I live in",residence,"\n",bio)
+print("My name is " + name +" I am " + occupation + " I love " + favorite_food + " I speak " + language + " \nI am " + age + " years old and I live in " + residence + " \n " + bio)
+print("Thanks for participating👏🍾")
